@@ -26,6 +26,7 @@ Differential results against real parsers live in `results/`:
 - [`results/papaparse-5.7.1.md`](results/papaparse-5.7.1.md) — 1/12 pass, 2026-12-03 (trailing empty row + mixed line endings)
 - [`results/csv-parse-5.6.0.md`](results/csv-parse-5.6.0.md) — 10/12 pass with defaults (11/12 with `relax_column_count`), 2026-12-03
 - [`results/fast-csv-5.0.8.md`](results/fast-csv-5.0.8.md) — 11/12 pass, 2026-12-03 (blank line yields `[]`)
+- [`results/d3-dsv-3.0.2.md`](results/d3-dsv-3.0.2.md) — 12/12 pass, 2026-12-03
 
 ## Cases
 
