@@ -1,0 +1,1 @@
+{"description":"Differential test corpus and a tiny Node runner for CSV parsers (RFC 4180 edge cases)","license":"MIT","name":"csv-edge-cases","scripts":{"test":"node run.mjs"},"type":"module","version":"1.0.0"}

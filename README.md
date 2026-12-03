@@ -1,0 +1,67 @@
+# csv-edge-cases
+
+Differential test corpus and a tiny Node.js runner for CSV parsers, built around
+the edge cases where real-world parsers disagree: quoted escapes, embedded
+newlines, mixed CRLF/LF, empty fields, trailing delimiters, and oversized fields.
+
+CSV 边角测试集：覆盖真实解析器最容易分歧的场景（引号转义、内嵌换行、CRLF
+混用、空字段、尾部分隔符、超长字段），附一个零依赖的 Node 测试运行器。
+
+## Quick start
+
+```sh
+node run.mjs                  # check all cases with the built-in parser
+node run.mjs --parser ./my-parser.mjs   # check your own parser instead
+npm test
+```
+
+A parser module must export `parse(text)` returning an array of rows, each row
+an array of strings. The runner prints `PASS`/`FAIL` per case and exits non-zero
+when any case fails.
+
+## Cases
+
+| file | what it pins down |
+|---|---|
+| `case-01-quoted-escapes.csv` | `""` inside a quoted field is one literal `"` |
+| `case-02-embedded-newline.csv` | a newline inside quotes does not end the record |
+| `case-03-crlf-mix.csv` | CRLF, LF and a trailing CR are all record separators |
+| `case-04-empty-fields.csv` | empty fields, including a row of only commas |
+| `case-05-trailing-delimiter.csv` | a trailing comma means a trailing empty field |
+| `case-06-quoted-empty.csv` | `""` is an empty field, not a missing one |
+| `case-07-comma-in-field.csv` | a comma inside quotes is data, not a separator |
+| `case-08-long-field.csv` | a 10,000-character field survives intact |
+| `case-09-no-trailing-newline.csv` | the last record counts without a trailing newline |
+| `case-10-header-only.csv` | a header with no data rows is one row |
+| `case-11-blank-line.csv` | a blank line is a row with one empty field |
+| `case-12-crlf-quoted.csv` | CRLF inside quotes stays inside the field |
+
+Expected outputs live in `cases.json` (one entry per case file).
+
+## Reference semantics
+
+`run.mjs` ships a small strict-ish RFC 4180 parser used as the reference:
+
+- Record separators: CRLF, LF, or a lone CR.
+- A field starting with `"` is quoted; `""` inside it is a literal `"`.
+- A closing quote must be followed by a comma, a record separator, or EOF.
+- A bare `"` anywhere else is treated literally (lenient, documented here —
+  strict parsers may reject it; the corpus has no such case).
+- A separator at EOF does not create an extra empty row; a blank line in the
+  middle does create a row with one empty field.
+- Empty input parses to zero rows.
+
+Where the RFC leaves room for interpretation, the choice above is the one the
+expected outputs encode. If your parser disagrees on purpose, say so in your
+own notes rather than silently changing `cases.json`.
+
+## Why this exists
+
+I needed a portable, dependency-free way to check a fast CSV parser against
+the cases that actually break in production, without dragging in a test
+framework. Each case is one file, one behaviour, and the runner is one file —
+easy to vendor into any project.
+
+## License
+
+MIT — see `LICENSE`.
