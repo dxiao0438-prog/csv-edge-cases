@@ -33,6 +33,7 @@ Differential results against real parsers live in `results/`:
 - [`results/babyparse-0.4.6.md`](results/babyparse-0.4.6.md) — 1/12 pass, 2026-12-04 (same profile as PapaParse: trailing empty row + CR-only splitting)
 - [`results/csv-string-4.1.1.md`](results/csv-string-4.1.1.md) — 12/12 pass, 2026-12-04
 - [`results/xlsx-0.18.5.md`](results/xlsx-0.18.5.md) — 10/12 pass, 2026-12-04 (blank line padded to sheet width + CRLF in quotes normalised to LF)
+- [`results/neat-csv-7.0.0.md`](results/neat-csv-7.0.0.md) — 11/12 pass, 2026-12-04 (blank line yields `[]`)
 
 ## Cases
 
