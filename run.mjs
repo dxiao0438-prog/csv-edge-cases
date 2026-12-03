@@ -70,7 +70,7 @@ async function main() {
   for (const c of manifest) {
     const text = readFileSync(path.join(here, c.file), "utf8");
     let got;
-    try { got = parseFn(text); } catch (e) { console.log(`FAIL ${c.file} (threw: ${e.message})`); continue; }
+    try { got = await parseFn(text); } catch (e) { console.log(`FAIL ${c.file} (threw: ${e.message})`); continue; }
     if (deepEqual(got, c.expected)) { passed += 1; console.log(`PASS ${c.file}`); }
     else {
       console.log(`FAIL ${c.file}`);

@@ -16,8 +16,12 @@ npm test
 ```
 
 A parser module must export `parse(text)` returning an array of rows, each row
-an array of strings. The runner prints `PASS`/`FAIL` per case and exits non-zero
+an array of strings (a Promise is fine — the runner awaits it, so stream-based
+parsers can be adapted). The runner prints `PASS`/`FAIL` per case and exits non-zero
 when any case fails.
+
+Differential results against real parsers live in `results/` — see
+[`results/csv-reader-1.0.0.md`](results/csv-reader-1.0.0.md) (12/12 pass, 2026-12-03).
 
 ## Cases
 
