@@ -20,8 +20,10 @@ an array of strings (a Promise is fine — the runner awaits it, so stream-based
 parsers can be adapted). The runner prints `PASS`/`FAIL` per case and exits non-zero
 when any case fails.
 
-Differential results against real parsers live in `results/` — see
-[`results/csv-reader-1.0.0.md`](results/csv-reader-1.0.0.md) (12/12 pass, 2026-12-03).
+Differential results against real parsers live in `results/`:
+
+- [`results/csv-reader-1.0.0.md`](results/csv-reader-1.0.0.md) — 12/12 pass, 2026-12-03
+- [`results/papaparse-5.7.1.md`](results/papaparse-5.7.1.md) — 1/12 pass, 2026-12-03 (trailing empty row + mixed line endings)
 
 ## Cases
 
