@@ -29,6 +29,7 @@ Differential results against real parsers live in `results/`:
 - [`results/d3-dsv-3.0.2.md`](results/d3-dsv-3.0.2.md) — 12/12 pass, 2026-12-03
 - [`results/csvtojson-2.0.14.md`](results/csvtojson-2.0.14.md) — 10/12 pass, 2026-12-04 (CRLF-only splitting + blank line dropped)
 - [`results/csv-parser-3.2.1.md`](results/csv-parser-3.2.1.md) — 11/12 pass, 2026-12-04 (blank line yields `[]`)
+- [`results/python-csv-3.12.md`](results/python-csv-3.12.md) — 11/12 pass, 2026-12-04 (blank line yields `[]`; first non-JS parser)
 
 ## Cases
 
