@@ -42,6 +42,7 @@ Differential results against real parsers live in `results/`:
 - [`results/polars-2.2.0.md`](results/polars-2.2.0.md) — 9/12 pass, 2026-12-04 (polars 2.2.0 read_csv; unquoted empty fields come back null)
 - [`results/duckdb-2.0.1.md`](results/duckdb-2.0.1.md) — 7/12 pass, 2026-12-04 (DuckDB 2.0.1 read_csv; dialect sniffing refuses mixed line endings, all empty fields null)
 - [`results/exceljs-4.4.0.md`](results/exceljs-4.4.0.md) — 10/12 pass, 2026-12-04 (exceljs 4.4.0 workbook.csv; all-empty rows never reach the caller)
+- [`results/d3-dsv-3.0.2-csvparse.md`](results/d3-dsv-3.0.2-csvparse.md) — 0/12 pass, 2026-12-04 (d3-dsv 3.0.2 csvParse object API; first row consumed as header — API contract, not the tokeniser)
 
 ## Cases
 
