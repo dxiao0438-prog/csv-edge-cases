@@ -38,6 +38,7 @@ Differential results against real parsers live in `results/`:
 - [`results/pandas-2.1.4.md`](results/pandas-2.1.4.md) — 10/12 pass, 2026-12-04 (blank line dropped + CRLF in quotes normalised to LF)
 - [`results/convert-csv-to-json-4.102.0.md`](results/convert-csv-to-json-4.102.0.md) — 10/12 pass, 2026-12-04 (all-empty rows dropped; quoted-field support off by default)
 - [`results/papaparse-5.7.1-skipempty.md`](results/papaparse-5.7.1-skipempty.md) — 10/12 pass, 2026-12-04 (PapaParse 5.7.1 with `skipEmptyLines: true`; config variant of the 1/12 default run)
+- [`results/csv-parse-4.16.3.md`](results/csv-parse-4.16.3.md) — 10/12 pass, 2026-12-04 (csv-parse 4.16.3 sync API; identical to 5.6.0 defaults on this corpus)
 
 ## Cases
 
