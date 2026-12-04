@@ -58,6 +58,7 @@ Differential results against real parsers live in `results/`:
 - [`results/csv-rex-0.7.0.md`](results/csv-rex-0.7.0.md) — 9/12 pass, 2026-12-05 (csv-rex 0.7.0; one detected newline char, blank line as null, long field throws)
 - [`results/csv42-5.0.3.md`](results/csv42-5.0.3.md) — 8/12 pass, 2026-12-05 (csv42 5.0.3; lone CR is content, trailing empty fields dropped)
 - [`results/nest-csv-parser-2.0.4.md`](results/nest-csv-parser-2.0.4.md) — 11/12 pass, 2026-12-05 (nest-csv-parser 2.0.4, wrapper over csv-parser 2.3.3; only the blank line fails, same as bare csv-parser 3.2.1)
+- [`results/node-csv-0.1.2.md`](results/node-csv-0.1.2.md) — 10/12 pass, 2026-12-05 (node-csv 0.1.2; quoted empty becomes null, last row dropped without trailing newline)
 
 ## Cases
 
