@@ -46,6 +46,7 @@ Differential results against real parsers live in `results/`:
 - [`results/pandas-2.1.4-python-engine.md`](results/pandas-2.1.4-python-engine.md) — 11/12 pass, 2026-12-04 (pandas 2.1.4 Python engine; CRLF kept intact, only the blank line dropped)
 - [`results/convert-csv-to-json-4.102.0-default.md`](results/convert-csv-to-json-4.102.0-default.md) — 5/12 pass, 2026-12-04 (convert-csv-to-json 4.102.0 default options; quotes kept literally, one switch costs 5 cases)
 - [`results/go-encoding-csv-1.25.4.md`](results/go-encoding-csv-1.25.4.md) — 10/12 pass, 2026-12-04 (Go 1.25.4 encoding/csv stdlib; blank lines ignored, CRLF in quotes normalised to LF)
+- [`results/csv-6.4.1.md`](results/csv-6.4.1.md) — 10/12 pass, 2026-12-04 (csv 6.4.1 umbrella; identical to csv-parse 5.6.0 default — same engine, same two failures)
 
 ## Cases
 
