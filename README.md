@@ -49,6 +49,7 @@ Differential results against real parsers live in `results/`:
 - [`results/csv-6.4.1.md`](results/csv-6.4.1.md) — 10/12 pass, 2026-12-04 (csv 6.4.1 umbrella; identical to csv-parse 5.6.0 default — same engine, same two failures)
 - [`results/babyparse-0.4.6-skipempty.md`](results/babyparse-0.4.6-skipempty.md) — 10/12 pass, 2026-12-04 (babyparse 0.4.6 skipEmptyLines: true; 1/12 → 10/12, blank line traded away)
 - [`results/fast-csv-5.0.8-headers.md`](results/fast-csv-5.0.8-headers.md) — 0/12 pass, 2026-12-04 (fast-csv 5.0.8 headers: true; first row eaten as header, same as d3 csvParse)
+- [`results/udsv-0.7.3.md`](results/udsv-0.7.3.md) — 8/12 pass, 2026-12-04 (udsv 0.7.3; first parser to throw on quoted newlines)
 
 ## Cases
 
