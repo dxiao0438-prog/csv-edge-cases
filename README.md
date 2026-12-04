@@ -40,6 +40,7 @@ Differential results against real parsers live in `results/`:
 - [`results/papaparse-5.7.1-skipempty.md`](results/papaparse-5.7.1-skipempty.md) — 10/12 pass, 2026-12-04 (PapaParse 5.7.1 with `skipEmptyLines: true`; config variant of the 1/12 default run)
 - [`results/csv-parse-4.16.3.md`](results/csv-parse-4.16.3.md) — 10/12 pass, 2026-12-04 (csv-parse 4.16.3 sync API; identical to 5.6.0 defaults on this corpus)
 - [`results/polars-2.2.0.md`](results/polars-2.2.0.md) — 9/12 pass, 2026-12-04 (polars 2.2.0 read_csv; unquoted empty fields come back null)
+- [`results/duckdb-2.0.1.md`](results/duckdb-2.0.1.md) — 7/12 pass, 2026-12-04 (DuckDB 2.0.1 read_csv; dialect sniffing refuses mixed line endings, all empty fields null)
 
 ## Cases
 
