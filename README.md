@@ -55,6 +55,7 @@ Differential results against real parsers live in `results/`:
 - [`results/csv-streamify-4.0.0.md`](results/csv-streamify-4.0.0.md) — 10/12 pass, 2026-12-05 (csv-streamify 4.0.0; CRLF rows leak a trailing \r into the last field)
 - [`results/jquery-csv-1.0.40.md`](results/jquery-csv-1.0.40.md) — 12/12 pass, 2026-12-05 (jquery-csv 1.0.40; fifth full pass, oldest parser to do it)
 - [`results/csv-walker-0.2.1.md`](results/csv-walker-0.2.1.md) — 12/12 pass, 2026-12-05 (csv-walker 0.2.1; sixth full pass, newest parser to do it)
+- [`results/csv-rex-0.7.0.md`](results/csv-rex-0.7.0.md) — 9/12 pass, 2026-12-05 (csv-rex 0.7.0; one detected newline char, blank line as null, long field throws)
 
 ## Cases
 
