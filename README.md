@@ -53,6 +53,7 @@ Differential results against real parsers live in `results/`:
 - [`results/csv-simple-parser-2.0.2.md`](results/csv-simple-parser-2.0.2.md) — 1/12 pass, 2026-12-04 (csv-simple-parser 2.0.2; tokenizer right, phantom null-padded trailing row)
 - [`results/incremental-csv-parser-1.1.1.md`](results/incremental-csv-parser-1.1.1.md) — 0/12 pass, 2026-12-04 (incremental-csv-parser 1.1.1; first row eaten as headers, no raw-row mode)
 - [`results/csv-streamify-4.0.0.md`](results/csv-streamify-4.0.0.md) — 10/12 pass, 2026-12-05 (csv-streamify 4.0.0; CRLF rows leak a trailing \r into the last field)
+- [`results/jquery-csv-1.0.40.md`](results/jquery-csv-1.0.40.md) — 12/12 pass, 2026-12-05 (jquery-csv 1.0.40; fifth full pass, oldest parser to do it)
 
 ## Cases
 
