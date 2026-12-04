@@ -51,6 +51,7 @@ Differential results against real parsers live in `results/`:
 - [`results/fast-csv-5.0.8-headers.md`](results/fast-csv-5.0.8-headers.md) — 0/12 pass, 2026-12-04 (fast-csv 5.0.8 headers: true; first row eaten as header, same as d3 csvParse)
 - [`results/udsv-0.7.3.md`](results/udsv-0.7.3.md) — 8/12 pass, 2026-12-04 (udsv 0.7.3; first parser to throw on quoted newlines)
 - [`results/csv-simple-parser-2.0.2.md`](results/csv-simple-parser-2.0.2.md) — 1/12 pass, 2026-12-04 (csv-simple-parser 2.0.2; tokenizer right, phantom null-padded trailing row)
+- [`results/incremental-csv-parser-1.1.1.md`](results/incremental-csv-parser-1.1.1.md) — 0/12 pass, 2026-12-04 (incremental-csv-parser 1.1.1; first row eaten as headers, no raw-row mode)
 
 ## Cases
 
