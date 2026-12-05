@@ -65,6 +65,7 @@ Differential results against real parsers live in `results/`:
 - [`results/csv-parse-7.0.3.md`](results/csv-parse-7.0.3.md) — 10/12 pass, 2026-12-05 (csv-parse 7.0.3; same two Invalid Record Length throws as v4/v5/v6, relaxed 11/12)
 - [`results/rust-csv-1.4.0.md`](results/rust-csv-1.4.0.md) — 11/12 pass, 2026-12-05 (Rust csv 1.4.0; prediction exact — only blank line dropped by design, mixed endings pass)
 - [`results/csvsync-1.3.3.md`](results/csvsync-1.3.3.md) — 10/12 pass, 2026-12-05 (csvsync 1.3.3; empty quoted field becomes a literal quote, quoted CRLF normalized to LF)
+- [`results/csv-streamer-2.0.3.md`](results/csv-streamer-2.0.3.md) — 9/12 pass, 2026-12-05 (csv-streamer 2.0.3; unquoted empty fields become null, blank line throws Invalid array length)
 
 ## Cases
 
