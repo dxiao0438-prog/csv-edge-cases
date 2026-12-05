@@ -74,6 +74,7 @@ Differential results against real parsers live in `results/`:
 - [`results/xlsx-0.18.5-raw-true.md`](results/xlsx-0.18.5-raw-true.md) — 9/12 pass, 2026-12-05 (xlsx 0.18.5 with raw: true; numbers stay numbers — costs case-02, fixes nothing; variant of batch 11's 10/12)
 - [`results/postman-csv-parse-4.0.2.md`](results/postman-csv-parse-4.0.2.md) — 10/12 pass, 2026-12-05 (@postman/csv-parse 4.0.2; fork of csv-parse 4 — identical to upstream 4.16.3, same two Invalid Record Length throws)
 - [`results/lyo-csv-parse-3.1.3.md`](results/lyo-csv-parse-3.1.3.md) — 11/12 pass, 2026-12-05 (@lyo/csv-parse 3.1.3; browser bundle of csv-parse 3 — blank line passes, only case-03 throws; best csv-parse-lineage score)
+- [`results/async-csv-3.0.0.md`](results/async-csv-3.0.0.md) — 10/12 pass, 2026-12-05 (async-csv 3.0.0; Promise wrapper over csv 6.6.4 / csv-parse 7.0.3 — identical to bare umbrella and to csv-parse 7.0.3; final batch, Kill Criteria cap reached)
 
 ## Cases
 
