@@ -71,6 +71,7 @@ Differential results against real parsers live in `results/`:
 - [`results/csv-lite-0.0.82.md`](results/csv-lite-0.0.82.md) — 8/12 pass, 2026-12-05 (csv-lite 0.0.82; digits become floats, quoted empty double-counts, blank line trimmed, quoted CRLF normalised)
 - [`results/csvster-0.1.1.md`](results/csvster-0.1.1.md) — 11/12 pass, 2026-12-05 (csvster 0.1.1; only the blank line fails — throws Missing columns; ignoreColumnCount: true makes it 12/12)
 - [`results/csv-iter-parse-0.1.3.md`](results/csv-iter-parse-0.1.3.md) — 6/12 pass, 2026-12-05 (csv-iter-parse 0.1.3; 1-char tail after a quote dropped; multi-line cells become nested arrays)
+- [`results/xlsx-0.18.5-raw-true.md`](results/xlsx-0.18.5-raw-true.md) — 9/12 pass, 2026-12-05 (xlsx 0.18.5 with raw: true; numbers stay numbers — costs case-02, fixes nothing; variant of batch 11's 10/12)
 
 ## Cases
 
