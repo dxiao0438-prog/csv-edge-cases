@@ -63,6 +63,7 @@ Differential results against real parsers live in `results/`:
 - [`results/shamus-csv-parser-1.4.1.md`](results/shamus-csv-parser-1.4.1.md) — 9/12 pass, 2026-12-05 (@shamus03/csv-parser 1.4.1; `\r` leaks into fields, blank line yields zero fields)
 - [`results/papaparse-5.7.1-skipempty-greedy.md`](results/papaparse-5.7.1-skipempty-greedy.md) — 9/12 pass, 2026-12-05 (PapaParse 5.7.1, skipEmptyLines "greedy"; all-empty row dropped, worse than "true" 10/12)
 - [`results/csv-parse-7.0.3.md`](results/csv-parse-7.0.3.md) — 10/12 pass, 2026-12-05 (csv-parse 7.0.3; same two Invalid Record Length throws as v4/v5/v6, relaxed 11/12)
+- [`results/rust-csv-1.4.0.md`](results/rust-csv-1.4.0.md) — 11/12 pass, 2026-12-05 (Rust csv 1.4.0; prediction exact — only blank line dropped by design, mixed endings pass)
 
 ## Cases
 
