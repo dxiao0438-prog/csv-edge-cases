@@ -72,6 +72,7 @@ Differential results against real parsers live in `results/`:
 - [`results/csvster-0.1.1.md`](results/csvster-0.1.1.md) — 11/12 pass, 2026-12-05 (csvster 0.1.1; only the blank line fails — throws Missing columns; ignoreColumnCount: true makes it 12/12)
 - [`results/csv-iter-parse-0.1.3.md`](results/csv-iter-parse-0.1.3.md) — 6/12 pass, 2026-12-05 (csv-iter-parse 0.1.3; 1-char tail after a quote dropped; multi-line cells become nested arrays)
 - [`results/xlsx-0.18.5-raw-true.md`](results/xlsx-0.18.5-raw-true.md) — 9/12 pass, 2026-12-05 (xlsx 0.18.5 with raw: true; numbers stay numbers — costs case-02, fixes nothing; variant of batch 11's 10/12)
+- [`results/postman-csv-parse-4.0.2.md`](results/postman-csv-parse-4.0.2.md) — 10/12 pass, 2026-12-05 (@postman/csv-parse 4.0.2; fork of csv-parse 4 — identical to upstream 4.16.3, same two Invalid Record Length throws)
 
 ## Cases
 
