@@ -66,6 +66,7 @@ Differential results against real parsers live in `results/`:
 - [`results/rust-csv-1.4.0.md`](results/rust-csv-1.4.0.md) — 11/12 pass, 2026-12-05 (Rust csv 1.4.0; prediction exact — only blank line dropped by design, mixed endings pass)
 - [`results/csvsync-1.3.3.md`](results/csvsync-1.3.3.md) — 10/12 pass, 2026-12-05 (csvsync 1.3.3; empty quoted field becomes a literal quote, quoted CRLF normalized to LF)
 - [`results/csv-streamer-2.0.3.md`](results/csv-streamer-2.0.3.md) — 9/12 pass, 2026-12-05 (csv-streamer 2.0.3; unquoted empty fields become null, blank line throws Invalid array length)
+- [`results/blazecsv-1.0.2.md`](results/blazecsv-1.0.2.md) — 1/12 pass, 2026-12-05 (blazecsv 1.0.2; no quote handling at all, phantom row after every trailing newline)
 
 ## Cases
 
