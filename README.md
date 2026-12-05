@@ -70,6 +70,7 @@ Differential results against real parsers live in `results/`:
 - [`results/simple-csv-reader-1.0.1.md`](results/simple-csv-reader-1.0.1.md) — 1/12 pass, 2026-12-05 (simple-csv-reader 1.0.1; unconditional 2-char strip eats every last field, CRLF-only default)
 - [`results/csv-lite-0.0.82.md`](results/csv-lite-0.0.82.md) — 8/12 pass, 2026-12-05 (csv-lite 0.0.82; digits become floats, quoted empty double-counts, blank line trimmed, quoted CRLF normalised)
 - [`results/csvster-0.1.1.md`](results/csvster-0.1.1.md) — 11/12 pass, 2026-12-05 (csvster 0.1.1; only the blank line fails — throws Missing columns; ignoreColumnCount: true makes it 12/12)
+- [`results/csv-iter-parse-0.1.3.md`](results/csv-iter-parse-0.1.3.md) — 6/12 pass, 2026-12-05 (csv-iter-parse 0.1.3; 1-char tail after a quote dropped; multi-line cells become nested arrays)
 
 ## Cases
 
