@@ -68,6 +68,7 @@ Differential results against real parsers live in `results/`:
 - [`results/csv-streamer-2.0.3.md`](results/csv-streamer-2.0.3.md) — 9/12 pass, 2026-12-05 (csv-streamer 2.0.3; unquoted empty fields become null, blank line throws Invalid array length)
 - [`results/blazecsv-1.0.2.md`](results/blazecsv-1.0.2.md) — 1/12 pass, 2026-12-05 (blazecsv 1.0.2; no quote handling at all, phantom row after every trailing newline)
 - [`results/simple-csv-reader-1.0.1.md`](results/simple-csv-reader-1.0.1.md) — 1/12 pass, 2026-12-05 (simple-csv-reader 1.0.1; unconditional 2-char strip eats every last field, CRLF-only default)
+- [`results/csv-lite-0.0.82.md`](results/csv-lite-0.0.82.md) — 8/12 pass, 2026-12-05 (csv-lite 0.0.82; digits become floats, quoted empty double-counts, blank line trimmed, quoted CRLF normalised)
 
 ## Cases
 
